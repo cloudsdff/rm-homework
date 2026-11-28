@@ -1,0 +1,12 @@
+[submodule "f103_w1"]
+	path = f103_w1
+	url = https://github.com/cloudsdff/f103_w1.git
+[submodule "f407_port"]
+	path = f407_port
+	url = https://github.com/cloudsdff/f407_port.git
+[submodule "gimbal"]
+	path = gimbal
+	url = https://github.com/cloudsdff/gimbal.git
+[submodule "webots_pendulum"]
+	path = webots_pendulum
+	url = https://github.com/cloudsdff/webots_pendulum.git
