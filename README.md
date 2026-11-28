@@ -100,3 +100,20 @@ rm-homework/
 | 任务01 | https://github.com/cloudsdff/f103_w1/releases |
 | 任务02（基础功能） | https://github.com/cloudsdff/gimbal/releases/download/v1.0/demo-task02.mp4 |
 | 任务02（闭环自稳） | https://github.com/cloudsdff/gimbal/releases/download/v1.0/demo-closed-loop.mp4 |
+
+---
+
+## 关于任务04（未提交）
+
+任务04（三选一中的"C. 平衡步兵"）**未提交**，原因如下：
+
+1. **硬件不可用**：任务02 调试期间 MPU6050 模块两次损坏（芯片有电、LED 亮，
+   但 I2C 接口不应答任何地址，J-Link 证实 GPIO 与总线电平正常）。
+   更换新模块后重新标定又占用了计划外的一天。
+2. **时间不足**：任务04 需要"数据采集 → 模型训练 → 量化 → 部署 → 实测"完整链路，
+   按实测进度至少 3 天，而截至 11-28 只剩 2 天。
+3. **取舍**：选择把已完成的三个任务做扎实（每个都有实测数据、开发日志、演示视频），
+   而不是交一个跑不通的半成品。
+
+**如果后续有补充机会**，任务04 的工程基础已具备：任务01 的分层框架、任务02 的
+IMU 采集与上位机、以及 CMSIS-NN 所需的工具链均可在 `f103_w1` / `f407_port` 中复用。
